@@ -67,6 +67,6 @@ All free on [Google Fonts](https://fonts.google.com):
 - **Instrument Sans** for body text
 - **IBM Plex Mono** for small uppercase labels
 
-## Usage
+## Copyright and trademarks
 
-The Z Rex name and logos are trademarks of Z Rex LLC. You may use these files to refer to Z Rex in press coverage, partner and collaboration materials, and approved promotional work. Please don't use them in a way that suggests endorsement or partnership that hasn't been agreed, or in your own product names or logos. For anything else, ask us at contact@zrexsolutions.com.
+© 2026 Z Rex LLC. All rights reserved. The Z Rex name, dino mark, logos and app icon are trademarks of Z Rex LLC. This repository is public so the files are easy to find, but it is **not** open source. You may use the files unchanged in press coverage, agreed partner and collaboration materials, and approved promotional work. Please don't modify the logos, use them in your own names or logos, or suggest an endorsement or partnership that hasn't been agreed. Full terms: [LICENSE.md](LICENSE.md). For anything else, contact contact@zrexsolutions.com.
